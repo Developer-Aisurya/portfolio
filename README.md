@@ -49,4 +49,4 @@ git clone https://github.com/Developer-Aisurya/portfolio
 ## 📬 Connect
 
 - GitHub: [Developer-Aisurya](https://github.com/Developer-Aisurya)
-- LinkedIn: coming soon
+- LinkedIn: [Aisurya Mallick](https://linkedin.com/in/aisurya-mallick)
